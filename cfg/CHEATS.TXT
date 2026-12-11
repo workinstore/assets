@@ -1,1 +1,3 @@
 $480p
+$SAFEMODE
+$SMOOTH
